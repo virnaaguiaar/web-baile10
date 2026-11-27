@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
  
-const BROKER = 'f827c8d7.ala.us-east-1.emqxsl.com';
+const BROKER = 'eff2b0a1.ala.us-east-1.emqxsl.com';
 const URL_WSS = `wss://${BROKER}:8084/mqtt`;
 const URL_WS  = `ws://${BROKER}:8083/mqtt`;
 const URL_HTTPS = `https://${BROKER}`;

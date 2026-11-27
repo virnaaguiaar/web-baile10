@@ -5,7 +5,7 @@ import RobotFloorMap from './RobotFloorMap';
 
 function ControleGiroscopio({ robotsPose = {}, id_robo = 'robo1', onRobotIdChange = () => {} }) {
     const brokerUrl = process.env.REACT_APP_MQTT_BROKER
-        || 'wss://f827c8d7.ala.us-east-1.emqxsl.com:8084/mqtt';
+        || 'wss://eff2b0a1.ala.us-east-1.emqxsl.com:8084/mqtt';
 
     const { sendCommand, isConnected } = useMQTT(brokerUrl);
 
